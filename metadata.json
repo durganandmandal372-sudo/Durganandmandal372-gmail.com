@@ -1,0 +1,6 @@
+{
+  "name": "ApnaSafar",
+  "description": "Simple bilingual local ride-hailing and digital driver earnings ledger (hisab-kitab) for Bike, E-Rickshaw, Auto, and Cab rides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
